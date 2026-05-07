@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP SPORTONLINE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Sarabun:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">SHOP<span> SPORTONLINE</span></div>
+            <div class="header-right">
+                <div class="search-box">
+                    <input id="searchInput" type="text" placeholder="Search products...">
+                    <button class="search-btn" onclick="doSearch()" aria-label="Search">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zM10 14a4 4 0 114-4 4 4 0 01-4 4z" />
+                        </svg>
+                    </button>
+                </div>
+                <button class="cart-btn" onclick="toggleCart()" aria-label="Open cart">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                        <path
+                            d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14l.84-2h7.45c.43 0 .81-.28.95-.68l1.58-4.59A1 1 0 0016.97 6H7.21l-.94-2H1v2h3l3.6 8.59-1.35 2.45C5.08 17.59 5 17.8 5 18a2 2 0 002 2h12v-2H7.42a.49.49 0 01-.45-.32l.03-.08L7.16 14z" />
+                    </svg>
+                    <span class="cart-count" id="cartCount" style="display:none">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="slide-bg"
+                    style="background-image: url('https://img.fcbayern.com/image/upload/f_auto/q_auto/ar_16:9,c_fill,g_custom,w_512/v1776620111/cms/public/images/fcbayern-com/homepage/Saison-25-26/Galerien/Spiele/fcb-vfb/08-fcbayern-stuttgart-260419-mel.jpg');">
+                </div>
+                <div class="slide-content">
+                    <div class="hero-badge">PAY DAY 5.5 × MAY DAY PROMOTION</div>
+                    <h1>SALE UP TO <span>#60%</span></h1>
+                    <p class="hero-sub">Complete fitness equipment</p>
+                    <div class="hero-date">1–7 MAY 2026 · Free shipping on orders over 1,000 THB</div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="slide-bg"
+                    style="background-image: url('https://sprintshop.com.py/cdn/shop/files/Leclerc_Polo.png?v=1747439741&width=1080');">
+                </div>
+                <div class="slide-content">
+                    <div class="hero-badge">LIMITED TIME SPORT GEAR DROP</div>
+                    <h1>MAX POWER <span>#50%</span></h1>
+                    <p class="hero-sub">Elite equipment for every athlete</p>
+                    <div class="hero-date">New collection · Same fast delivery</div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="slide-bg"
+                    style="background-image: url('https://s.hdnux.com/photos/01/27/50/32/22972079/9/1920x0.jpg');">
+                </div>
+                <div class="slide-content">
+                    <div class="hero-badge">SHOP THE RED BLACK EDITION</div>
+                    <h1>TRAIN HARDER <span>#70%</span></h1>
+                    <p class="hero-sub">Premium fitness gear with elite style</p>
+                    <div class="hero-date">Best sellers · Shop now</div>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="swiper-pagination"></div> -->
+    </div>
+
+    <!-- SPONSOR LOGO MARQUEE -->
+    <section class="sponsor-bar" aria-label="Sponsor logos">
+        <div class="sponsor-bar__track">
+            <div class="sponsor-logo"><img src="https://1000logos.net/wp-content/uploads/2016/10/Adidas-Logo.png"
+                    alt="Adidas"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/1280px-Logo_NIKE.svg.png"
+                    alt="Nike"></div>
+            <div class="sponsor-logo"><img src="https://upload.wikimedia.org/wikipedia/en/d/da/Puma_complete_logo.svg"
+                    alt="Puma"></div>
+            <div class="sponsor-logo"><img src="https://logos-world.net/wp-content/uploads/2023/12/F1-Logo.png"
+                    alt="Formula 1"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/3/37/Jumpman_logo.svg/250px-Jumpman_logo.svg.png"
+                    alt="Jordan Brand"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/National_Basketball_Association_logo.svg/250px-National_Basketball_Association_logo.svg.png"
+                    alt="NBA"></div>
+            <!-- Duplicate for seamless loop -->
+            <div class="sponsor-logo"><img src="https://1000logos.net/wp-content/uploads/2016/10/Adidas-Logo.png"
+                    alt="Adidas"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/1280px-Logo_NIKE.svg.png"
+                    alt="Nike"></div>
+            <div class="sponsor-logo"><img src="https://upload.wikimedia.org/wikipedia/en/d/da/Puma_complete_logo.svg"
+                    alt="Puma"></div>
+            <div class="sponsor-logo"><img src="https://logos-world.net/wp-content/uploads/2023/12/F1-Logo.png"
+                    alt="Formula 1"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/3/37/Jumpman_logo.svg/250px-Jumpman_logo.svg.png"
+                    alt="Jordan Brand"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/National_Basketball_Association_logo.svg/250px-National_Basketball_Association_logo.svg.png"
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/National_Basketball_Association_logo.svg/250px-National_Basketball_Association_logo.svg.png"
+                    alt="NBA"></div>
+            <!-- Duplicate for seamless loop -->
+            <div class="sponsor-logo"><img src="https://1000logos.net/wp-content/uploads/2016/10/Adidas-Logo.png"
+                    alt="Adidas"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/1280px-Logo_NIKE.svg.png"
+                    alt="Nike"></div>
+            <div class="sponsor-logo"><img src="https://upload.wikimedia.org/wikipedia/en/d/da/Puma_complete_logo.svg"
+                    alt="Puma"></div>
+            <div class="sponsor-logo"><img src="https://logos-world.net/wp-content/uploads/2023/12/F1-Logo.png"
+                    alt="Formula 1"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/3/37/Jumpman_logo.svg/250px-Jumpman_logo.svg.png"
+                    alt="Jordan Brand"></div>
+            <div class="sponsor-logo"><img
+                    src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/National_Basketball_Association_logo.svg/250px-National_Basketball_Association_logo.svg.png"
+                    alt="NBA"></div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <div class="section">
+        <h2 class="section-title" id="sectionTitle">New Arrivals</h2>
+        <div class="products-grid" id="productsGrid"></div>
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <!-- CART OVERLAY -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- CART SIDEBAR -->
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <div class="cart-title"><span class="icon cart-title-icon" aria-hidden="true"><svg viewBox="0 0 24 24"
+                        width="20" height="20" fill="currentColor">
+                        <path
+                            d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zM7.16 14l.84-2h7.45c.43 0 .81-.28.95-.68l1.58-4.59A1 1 0 0016.97 6H7.21l-.94-2H1v2h3l3.6 8.59-1.35 2.45C5.08 17.59 5 17.8 5 18a2 2 0 002 2h12v-2H7.42a.49.49 0 01-.45-.32l.03-.08L7.16 14z" />
+                    </svg></span> Shopping Cart</div>
+            <button class="close-btn" onclick="toggleCart()" aria-label="Close cart"><svg viewBox="0 0 24 24" width="18"
+                    height="18" fill="currentColor" aria-hidden="true">
+                    <path
+                        d="M18.3 5.71a1 1 0 00-1.41 0L12 10.59 7.11 5.7A1 1 0 105.7 7.11L10.59 12l-4.89 4.89a1 1 0 101.41 1.41L12 13.41l4.89 4.89a1 1 0 001.41-1.41L13.41 12l4.89-4.89a1 1 0 000-1.4z" />
+                </svg></button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer" id="cartFooter" style="display:none">
+            <div class="cart-total">
+                <span class="cart-total-label">Total</span>
+                <span class="cart-total-amount" id="cartTotal">0.00 THB</span>
+            </div>
+            <button class="checkout-btn">Checkout →</button>
+        </div>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <span class="logo">SHOP<span style="color:white"> SPORTONLINE</span></span>
+                <p>Your one-stop shop for all sports equipment and accessories.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li>About Us</li>
+                    <li>Careers</li>
+                    <li>Press</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li>Contact Us</li>
+                    <li>Returns Policy</li>
+                    <li>Track Order</li>
+                    <li>Payment Methods</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright © 2026 SHOP SPORTONLINE · All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
