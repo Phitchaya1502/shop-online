@@ -1,6 +1,6 @@
  :root {
-   --gold: #c41411;
-   --gold-dark: #A31F32;
+   --gold: #ff0000;
+   --gold-dark: #ff0000;
    --bg: #0D0D0D;
    --bg2: #111111;
    --bg3: #161616;
@@ -887,7 +887,7 @@
  .footer-brand .logo {
    font-size: 1.8rem;
    margin-bottom: 12px;
-   display: block;
+   /* display: block; */
    transition: transform 0.3s ease, color 0.3s ease;
    cursor: pointer;
  }
